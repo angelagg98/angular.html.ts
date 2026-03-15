@@ -1,0 +1,36 @@
+
+<h1> Mi primera app en Angular 22</h1>
+<p> semana 1: instalacion y primer componente</p>
+
+<h1> Perfil </h1>
+<h2> Nombre: angela garcia</h2>
+<p>Rol: desarrolladora de frontend </p>
+
+<ul>
+  <li> HTML</li>
+  <li>CSS</li>
+  <li>Type Scrip </li>
+</ul>
+
+<button> Contactar</button>
+
+<h1> semana 2 - typescrip aplicacion</h1>
+<p><strong> Usuarios activos:</strong> {{ getActiveUsersCount()}}</p>
+<h2> Lista de usuarios</h2>
+ 
+<ul>
+  @for ( u of users; track u.id){
+    <li style="margin-bottom: 10px;">
+      <strong>{{ u.name}}</strong>-{{ u.email}}
+      <span> 1 Activo : {{ u.phone}}</span>
+      @if (u.phone){
+        <span> | tel: {{u.phone}}</span>
+      }
+
+      <button (click)="toggleActive(u.id)" style="margin-left: 10px;">
+        cambiar estadi
+      </button>
+    </li>
+  }
+</ul>
+

@@ -1,0 +1,15 @@
+<h1> semana 2 - TypeScript aplicado  </h1>
+<h2> lista de usuarios</h2>
+
+<ul>
+    @for ( u of users; track u.id){
+        <li>
+            <strong>{{u.name}}</strong> - {{ u.email}}
+            <span>({{ u.role}})</span>
+            <span> | Activo: {{ u.isActive}}</span>
+            @if (u.phone){
+                <span> | Tel: {{ u.phone}}</span>
+            }
+        </li>
+    }
+</ul>
